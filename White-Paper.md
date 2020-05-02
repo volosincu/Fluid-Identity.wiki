@@ -64,6 +64,9 @@ The identity images are the other categories of identities that an entity can cr
 The Manifold at his core is an client software aplication that can be implemented to run as a desktop or mobile application, or be installed on a small portable device like a token device.
 The Manifold will communicate with and API that provides the latest state of the Identity or connect to the system, download, update and keep a necessary chunk of the ladger in order to have the latest state.
 
+<img alt="National card id" src="https://raw.githubusercontent.com/volosincu/volosincu.github.io/master/images/id-card-cut.jpg" width="250" height="220"/>
+<img alt="National card id" src="https://raw.githubusercontent.com/volosincu/volosincu.github.io/master/images/manifold.jpg" width="360" height="540"/>
+
 ### II - Identity Images
 If the RIO represents the initial Group Identity, or the initial Identity Category the Identity Images is just a name for the rest of the identity categories. 
   - Official Identity
@@ -98,6 +101,8 @@ The TI is a cloned or shadow identity that has an expire date.
 #### Impersonation/Delegation Identity
 In the current legal domain an entity can delegate a person or a advocacy firm to represent it's interests in some contract, negotiation, deal, etc. With Fluid Identity ledger this became a function of the identity without the need for some time wasted and some paperwork at a notary. From my personal Manifold I can delegate or give the right for some entity to represent me for a given period or for a limited number of times. We can think of a clone identity from my RIO but sent to someone else Manifold address id.
 
+<img alt="National card id" src="https://raw.githubusercontent.com/volosincu/volosincu.github.io/master/images/manifold-rio-official-identities.jpg" width="630" height="370"/>
+
 #### Legal Identity
 The legal identity can be seen as other type official identity in the sesnse that it starts with a RIO as the Official Identity (OI) but it's functions and behaviour differ from the OI (Official Identity).
 The Legal Identity can represent entities like:
@@ -105,6 +110,9 @@ The Legal Identity can represent entities like:
  - collaboration
  - non profit organization, etc
  
+<img alt="National card id" src="https://raw.githubusercontent.com/volosincu/volosincu.github.io/master/images/manifold-rio-legal-identity.jpg" width="630" height="370"/>
+
+
 Use cases and applications
 --------------------------
 ```
