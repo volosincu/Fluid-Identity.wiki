@@ -40,8 +40,8 @@ Proiectarea acestui sistem pleacă de la conceptul Rădăcinii de Identitate pri
 Motivația și utilitatea Protocolului Identității Fluide va fi sa faciliteze identificarea și verificarea unei entități, rapid, accesibil și într-o maniera sigura folosind un registru descentralizat, public și distribuit. Registru devine astfel disponibil pentru a fi accesat de persoanele, companiile și instituțiile care au nevoie sa efectueze verificări de identitate fără a expune sau compromite date confidențiale.
 
 
-System design
--------------
+Proiectare Sistem
+-----------------
 Secțiunea aceasta va descrie arhitectura sistemului și interacțiunea dintre componentele constituente la un nivel înalt. 
 
 ### RI - Rădăcina Identității
@@ -58,16 +58,21 @@ Nodul Principal reprezinta un tip de nod în sistem care are permisiunea de a cr
 Un Nod Comun este un tip de nod a cărui responsabilitate va fi sa valideze II (Imaginile Identității) împreuna cu tranzacțiile de identitate care au loc în rețea. Un NC nu va putea crea RI.
 
 ### Manifold-ul
-This name referres to the software component that an entity X that is active in the system, can create or use it's own Identities Images.
-The identity images are the other categories of identities that an entity can create, assign or be asigned to. 
-The Manifold at his core is an client software aplication that can be implemented to run as a desktop or mobile application, or be installed on a small portable device like a token device.
-The Manifold will communicate with and API that provides the latest state of the Identity or connect to the system, download, update and keep a necessary chunk of the ladger in order to have the latest state.
+Acest nume se referă la componenta software pe care o entitate X, activă în sistem, o poate utiliza pentru a crea propriile sale imagini de identitate.
+Prin termenul de Imagini de Identitate ne referim la celelalte categorii de identități pe care o entitate le poate crea, atribui sau fi atribuite ei.
+Monifold-ul este o aplicație de software client care poate fi implementată pentru a rula ca aplicație desktop și mobil, sau poate fi instalată pe un dispozitiv portabil mic, precum un dispozitiv token.
+Manifold-ul va comunica cu API-ul registrului care oferă cea mai recentă stare (a Identității Fluide) sau se va conecta la sistem, va descărca, actualiza și păstra o bucată necesară a registrului pentru a avea cea mai recentă stare. 
 
 <img alt="National card id" src="https://raw.githubusercontent.com/volosincu/volosincu.github.io/master/images/id-card-cut.jpg" width="250" height="220"/>
 <img alt="National card id" src="https://raw.githubusercontent.com/volosincu/volosincu.github.io/master/images/manifold.jpg" width="360" height="540"/>
 
-### II - Identity Images
-If the RIO represents the initial Group Identity, or the initial Identity Category the Identity Images is just a name for the rest of the identity categories. 
+### II - Imagini Identități
+Dacă Rădăcina Identității formează Categoria inițiala a Identității, termenul Imaginile Identități este un nume pentru a ne referi la celelalte categorii de identități.
+  - 
+  - 
+  - 
+  - 
+
   - Official Identity
   - Clone Identity
   - Shadow Identity
