@@ -16,13 +16,14 @@ Protocolul Identității Fluide (PIF) este un protocol distribuit, coeziv și un
     -   [Manifold-ul](#manifold-ul)
     -   [II - Imagini Identități](#ii---imagini-identități)
     -   [Identitatea Oficială](#identitatea-oficială)
-    -   [Clone Identity](#clone-identity)
-    -   [Shadow Identity](#shadow-identity)
-    -   [Temporary Identity](#temporary-identity)
-    -   [Impersonation/Delegation Identity](#impersonationdelegation-identity)
-    -   [Legal Identity](#legal-identity)
--   [Use cases and applications](#use-cases-and-applications)
--   [Glosary](#glosary)
+    -   [Identitatea Clonă](#identitatea-clonă)
+    -   [Identitatea Umbră](#identitatea-umbră)
+    -   [Identitatea Temporară](#identitatea-temporară)
+    -   [Identitate Impersonalizare/Delegare](#identitate-impersonalizaredelegare)
+    -   [Identitate Juridică](#identitate-juridică)
+-   [Utilitate și aplicații](#utilitate-și-aplicații)
+-   [Întrebări și răspunsuri](#întrebări-și-răspunsuri)
+-   [Termeni](#termeni)
 
 
 Introducere Identitate Fluidă
@@ -67,21 +68,15 @@ Manifold-ul va comunica cu API-ul registrului care oferă cea mai recentă stare
 <img alt="National card id" src="https://raw.githubusercontent.com/volosincu/volosincu.github.io/master/images/manifold.jpg" width="360" height="540"/>
 
 ### II - Imagini Identități
-Dacă Rădăcina Identității formează Categoria inițiala a Identității, termenul Imaginile Identități este un nume pentru a ne referi la celelalte categorii de identități.
-  - 
-  - 
-  - 
-  - 
-
-  - Official Identity
-  - Clone Identity
-  - Shadow Identity
-  - Temporary Identity
-  - Judiciary Identity
-  - Legal Identity
-  - Impersonation Identity
+Dacă Rădăcina Identității formează Categoria inițială a Identității, termenul Imaginile Identități este un nume pentru a ne referi la celelalte categorii de identități.
+  - Identitatea Oficială
+  - Identitatea Clonă
+  - Identitatea Umbră
+  - Identitatea Temporară
+  - Identitate Impersonalizare
+  - Identitate Juridică
  
-#### Official Identity
+#### Identitatea Oficială
 The official identity is represented by the most know identity methods like:
   - passport
   - national id card
@@ -90,80 +85,81 @@ The official identity is represented by the most know identity methods like:
   - CIF (Fiscal Identification Code) * Romanian fiscal system
   - biometric data
   - online patterns
-The data above can have a double aspect, one one side represents a private information that allegedly no one should have access to it, except the entity own it and the state instututions. In reality this information is exchanges not only between the entity (a person or a company) and the state but also between 2 entities (in a buy-sell transaction) or from a company with an person. In all this cases, the so called private information, is disclosed and eventually or possible verified with state centralized mechanisms of validation.
-The RIO will be created and will hold this private information secure make it accessible only on demand. A person for example will be able to continue to use it's id card as before or chose to use a Manifold to prouve it's identity. This way we keep the legacy "official id card" method compatible with the Fluid Identity network and old legacy identification way.
+Datele de mai sus pot avea un dublu aspect, o parte reprezintă o informație privată la care se presupune că nimeni nu ar trebui să aibă acces la ea, cu excepția entității care o deține și a instituțiilor autorizate a statului. În realitate, aceste informații sunt schimbate în diverse tranzacții care implica o varietate de actori: o persoană/o companie și stat, între 2 entități (într-o tranzacție cumpărare-vânzare), etc. În toate aceste cazuri, informațiile private, sunt expuse și eventual verificate cu metodele, lente, centralizate oferite de instituțiile acreditate a statului.
+După ce RI este creată, Manifold-ul va păstra securizată această informație pentru a face verificări la cerere. O persoană, de exemplu, va putea continua să-și folosească cartea de identitate ca înainte sau poate alege să folosească un Manifold pentru ași demonstra identitatea. În acest fel, păstrăm metoda „carte de identitate oficială” compatibilă cu rețeaua de Identitate Fluidă.
 
-#### Clone Identity
-The Clone Identity is a type of identity that, as it name states is a clone of the Official Identity. It prouves that the entity is real but the information that it discloses is fictional (imaginary or random generated - name, address, birthday). For example a famous person might use a cloned identity to travel, book a hotel, do shopping, go to concerts but all this using a clone identit(y/ies) that assure the authenticity and genuie good intention of the tranzaction and that the person is real and isn't commiting a fraud. In case of an undesired event the authorities can trace and find that person instantly as the Clone Identity is a object in a category that can be mapped to the RIO. 
+#### Identitatea Clonă
+Identitatea clonă este un tip de identitate care, așa cum spune numele este o clonă a identității oficiale. Aceasta identitate dovedește că entitatea este reală, dar informațiile pe care le dezvăluie sunt fictive (imaginare sau aleatoare, generate - nume, adresă, ziua de naștere). De exemplu, o persoană celebră poate folosi o identitate clonată pentru a călători, rezerva un hotel, face cumpărături, merge la concerte, dar toate acestea folosind o Identitate Clonă care asigură autenticitatea și intenția bună a tranzacției și că persoana respectivă este reală, nu comite o fraudă. În cazul unui eveniment nedorit, autoritățile pot urmări și găsi acea persoană instantaneu, deoarece identitatea clonă este un obiect dintr-o categorie care poate fi mapată la RI (Rădăcina Identității).
 
-#### Shadow Identity
-This type of identity is a shallow light form of identity that doesn't hold any type of information (name, address, birthday, etc). It's just a empty shell. It can only be used just to prove that the entity is real. Many cases when we identify ourselves in fact we just need to prouve that we are a real person registred in some ledger (like the entry scanner for office, hospital, statium) so in this manner the identity is not exposed and the Shadow Identity saves space on the Fluid Identity ledger by not saving data used only once and that is not in fact needed.
+#### Identitatea Umbră
+Acest tip de identitate reprezintă doar o _forma_ identității și nu deține niciun tip de informații (nume, adresă, ziua de naștere, etc). Este doar un înveliș care are forma obiectului inițial dar nimic în interior. Poate fi folosit doar pentru a demonstra că entitatea entității este reală. Multe cazuri când ne identificăm, de fapt, trebuie doar să facem dovada că suntem o persoană reală înregistrată într-un registru (cum ar fi scanerul de intrare pentru birou, spital, etc), astfel încât identitatea nu este expusă și Identitatea Umbră economisește spațiu pe registrul de Identificare Fluidă, prin faptul că nu se salvează date care nu sunt folosite.
 
-#### Temporary Identity
-The TI is a cloned or shadow identity that has an expire date.
+#### Identitatea Temporară
+Identitatea Temporară este o Identitate Clonă sau Identitatea Umbră cu o data de expirare.
 
-#### Impersonation/Delegation Identity
-In the current legal domain an entity can delegate a person or a advocacy firm to represent it's interests in some contract, negotiation, deal, etc. With Fluid Identity ledger this became a function of the identity without the need for some time wasted and some paperwork at a notary. From my personal Manifold I can delegate or give the right for some entity to represent me for a given period or for a limited number of times. We can think of a clone identity from my RIO but sent to someone else Manifold address id.
+#### Identitate Impersonalizare/Delegare
+În domeniul juridic actual, o entitate poate delega o alta entitate (ex. persoană sau o firmă de avocatură) pentru a reprezenta interesele sale în anumite contracte, negocieri, tranzacții, etc. Cu ajutorul registrului Fluid Identity, acesta devine o funcție a identității, fără a fi nevoie de ceva timp pierdut și documente semnate la un notar. Din Manifold am opțiunea de a delega, de a da dreptul unei entități să mă reprezinte pentru o anumită perioadă sau pentru un număr de ori, limitat. Putem sa o vedem ca la o identitate clonă a Identității Oficiale a mea, dar trimisă la altcineva, la adresa Manifold-ului a altei entități.
 
 <img alt="National card id" src="https://raw.githubusercontent.com/volosincu/volosincu.github.io/master/images/manifold-rio-official-identities.jpg" width="630" height="370"/>
 
-#### Legal Identity
-The legal identity can be seen as other type official identity in the sesnse that it starts with a RIO as the Official Identity (OI) but it's functions and behaviour differ from the OI (Official Identity).
-The Legal Identity can represent entities like:
+#### Identitatea juridică
+Identitatea juridică poate fi văzută ca un alt tip de identitate oficială, care începe cu o RI, la fel ca identitate oficială (OI), dar funcțiile și comportamentul său diferă de Identitate oficială.
+Identitatea juridică poate reprezenta entități precum:
+ - colaborare
  - a venture
- - collaboration
- - non profit organization, etc
+ - organizatie non-profit, etc
  
 <img alt="National card id" src="https://raw.githubusercontent.com/volosincu/volosincu.github.io/master/images/manifold-rio-legal-identity.jpg" width="630" height="370"/>
 
 
-Use cases and applications
---------------------------
-```
-1. Institutional upgrade for current society, bussines and antreprenorial needs  
-2. Financial services
-3. Medical services
-4. Legal contracts
-5. Border security
-6. Security
-7. Privacy
+Utilitate și aplicații
+----------------------
 ```
 
-Question and Answers
---------------------
+1. Aducerea la zi a conceptului de identificare, la nevoile societății, mediului de afaceri și antreprenoriat
+2. Servicii Financiare
+3. Servicii Medicale
+4. Contracte, rapoarte juridice
+5. Securitatea granițelor
+6. Securitate
+7. Confidențialitate
+8. IOT
+```
 
-1. Will the current forms of identity disapear?
+Întrebări și răspunsuri
+-----------------------
 
-`The current forms of id will live along and inside the new framework. Card id, passaport will became a subset in the identity concept.`
+1. Asta înseamnă ca vor dispărea metodele prezente de identificare ca Cartea de Identitate?
+`Metodele actuale vor continua sa existe împreună cu cele digitale a noului protocol. CI, pașaportul vor fi un subset a conceptului identificare.`
 
-2. There are many persons that still don't have experience using computers. How they will adapt to this concept?
+2. Încă sunt multi oameni care nu au experiență cu utilizarea unui calculator. Cum se vor adapta ei la această metodă?
+ `Ei vor putea folosi în continuare metoda veche și cu timpul vor putea învăța treptat cum se folosește noul concept.`
+
+3. Sistemul pare ca este prea complicat și prea complex doar pentru ca cineva sa se identifice și sa-și dovedească identitatea. Deja exista legi care sa asigure securitatea și confidențialitatea datelor, de ce nu ar fi ele suficiente?
+
+`Protocolul Identitatea Fluida este creat pentru a fi la standardele digitale curente în care interacțiunea, comunicarea se întâmpla instantaneu, sigur și ușor fără cereri, fără birocrație. Sistemul poate fi integrat cu sisteme de plati moderne, distribuite, cu sisteme de monetizare a conținutului online, monede digitale, servicii online (bănci, asigurări, companii, instituții), etc`
+Protocolul deoarece folosește un registru public deschide oportunitatea ca parți terțe ca persoane, companii și instituții sa se integreze și sa folosească în noi moduri mai inovative anumite servicii care pana acum necesitau verificare identității într-un mod birocratic și lent. 
  
-`They can still use the legacy forms and with time learn the concepts of new system.`
-
-3. The system looks like an over engineering work for just identify someone. There are already laws and policies in place that cover security and privacy issues.
-
-`Fluid Identity protocol is targeted for a digital connected world where interaction between different entities has to happend fast, transparent, compatible with new communication means like fast distributed transactions, monetized content, digital currencies.
-The Fluid Identity network is the API that institution, companies (banks, recruitment companies, utilities companies) and individuals can integrate in their applications and even use to develop further concepts on this protocol.`
-
-
-Glosary
+Termeni
 -------
 
 [identity](https://www.merriam-webster.com/thesaurus/identity%20card) (card) - something presented to show that someone is the person they claim to be
 
 [fluid](https://en.wikipedia.org/wiki/Fluid) - "In physics, a fluid is a substance that continually deforms (flows) under an applied shear stress, or external force. Fluids are a phase of matter and include liquids, gases and plasmas."
 
-[entity](https://www.merriam-webster.com/thesaurus/entity) - "being or existence, especially when considered as distinct, independent, or self-contained"
+[entitate](https://dexonline.ro/definitie/entitate) - "Conținut de sine stătător, existență determinată (ca întindere, importanță, valoare etc.)."
 
-[manifold](#the-manifold) In this paper the word is used as name and designate the software component of the Fluid Identity network.
-"In mathematics, a [manifold](#https://en.wikipedia.org/wiki/Manifold) is a topological space that locally resembles Euclidean space near each point."
 
-[1. category](https://www.merriam-webster.com/dictionary/category) any of several fundamental and distinct classes to which entities or concepts belong
-[2. category](https://en.wikipedia.org/wiki/Category_theory) "Algebraic structures, with their associated homomorphisms, form mathematical categories."
+[manifold](#the-manifold) În acest text cuvântul este folosit pentru a denumi o componenta software a PIF (protocolului Identitate Fluida)
 
-[group](https://en.wikipedia.org/wiki/Group_theory) - "In mathematics, a group is a set equipped with a binary operation that combines any two elements to form a third element in such a way that four conditions called group axioms are satisfied, namely closure, associativity, identity and invertibility."
+"În matematică, un [manifold-ul](#https://en.wikipedia.org/wiki/Manifold) este un spațiu topologic, care la o scară destul de mică are proprietățile unui spațiu euclidian."
 
-[legal](#https://www.merriam-webster.com/thesaurus/legal) - "following or according to the rules"
+[1. categorie](https://dexonline.ro/definitie/categorie) "Noțiune fundamentală care exprimă proprietățile și relațiile esențiale și generale ale obiectelor și fenomenelor realității."
+[2. categorie](https://ro.wikipedia.org/wiki/Categorie_(matematic%C4%83)) "Teoria categoriilor este o ramură a matematicii care încearcă să generalizeze toată matematica în termeni de categorii, indiferent ce reprezintă obiectele și săgețile lor."
+
+[grup](https://ro.wikipedia.org/wiki/Grup_(matematic%C4%83)) - "În matematică, un grup este o mulțime echipată cu operația binară care combină orice două elemente ale ei pentru a forma un al treilea element în așa fel încât sunt satisfăcute patru condiții, denumite axiomele grupurilor, și anume închiderea, asociativitatea, identitatea și inversabilitatea. "
+
+[juridic](#https://dexonline.ro/definitie/juridic) - "1 Care ține de legi. 2 Privitor la drept. 3 Specific dreptului. 4 De drept. 5 (Îs) Persoană ~ă Organizație sau instituție cu patrimoniu propriu și administrație de sine stătătoare, care are drepturi și obligații, printre care dreptul de a se prezenta în fața justiției."
 
 
 
