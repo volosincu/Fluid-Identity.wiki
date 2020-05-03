@@ -8,7 +8,7 @@ Pe aceasta hârtie fiecare dintre noi are scris un nume, un prenume, o adresă �
 Posibil ca aceste date sa fie mai mult sau mai putin interesante dar ele ajung sa fie de cele mai multe ori ca un semn (sau o stampila) pusa pe acea persoana, și chiar uneori, aceste date sa marcheze identitatea persoanei. Mai interesanta este fotografia care de multe ori poate trezi o amintire sau fi chiar un subiect de vorba sau chiar de glumit (doar în unele culturi).
 Rândurile de mai sus nu pregătesc un text satiric sau ceva amuzant, ele defapt descriu un fapt pe care am ajuns sa îl consideram real, ca ceva absolut deși documentul de identitate cu datele din el reprezinta un concept abstract: identificarea corectă, transparentă a unui cetățean sau entitate, un mecanism de încapsulare și asigurare a **Încrederii**._
 
-_În afara de a dovedi că persoana A este adevărată, că este cine spune că este, restul informațiilor ca nume, prenume, adresa ar trebui sa fie doar opționale sau la alegere, pentru ca nu au însemnătatea care societatea le-a atribuit, ele sunt doar niște date de umplutură, moștenite din vechile obiceiuri ale societății. Fie ca ma cheamă ABC sau maine îmi schimb numele în XYZ eu sunt acela și metoda prin care ma identific trebuie sa-mi permită asta._
+_În afara de a dovedi că persoana A este adevărată, că este cine spune că este, restul informațiilor ca nume, prenume, adresa ar trebui sa fie doar opționale sau la alegere, pentru ca nu au însemnătatea care societatea le-a atribuit, ele sunt doar niște date de umplutură, moștenite din vechile obiceiuri ale societății. Fie ca ma cheamă ABC sau maine îmi schimb numele în XYZ eu sunt același, și metoda prin care ma identific trebuie sa-mi permită asta._
 
 
 **Cuprins**
