@@ -1,7 +1,11 @@
 # Protocol Identitate-Fluida
 
-Protocolul Identității Fluide (PIF) este un protocol distribuit, coeziv și universal pentru crearea de metode digitale de identitate și totodată un standard de verificare a identității. 
-În cadrul PIF, identitatea este definită ca o structură care pornește de la un obiect numit Rădăcina Identității, de la baza și cu ajutorul căruia vor putea fi create diverse tipuri de identitate granulare ca documente/cărți de identitate, certificate de naștere, identități digitale și alte noi concepte de identitate. 
+### Abstract
+_Scopul protocolului și sistemul IF este clar și simplu: sa dovedească ca o persoana A este adevărata, ca este cine spune ca este și poate fi identificata de autoritățile acreditate adică ca este de încredere. Aceasta teza demonstrează și propune ca identificarea unei persoane sa fie un concept adaptat prezentului, sa fie rapida, transparenta, accesibila și sigura(asigure confidențialitatea).
+În adolescenta majoritatea oamenilor i-au parte la ritual comun destul de interesant: primirea unui document de identitate. În cele mai multe tari, componenta principala a acestui ritual este o înregistrare într-un registru al statului în timpul căruia se face o fotografie iar apoi primim un document cartonat de hârtie. Aceasta hârtie trebuie reînnoita după un interval de timp și e nevoie sa îl prezentam în multe situații, ocazii și în diferite interacțiuni cu statul, în tranzacții de vânzare-cumpărare, înscrieri pentru servicii publice și private, s.a.m.d.
+Pe aceasta hârtie fiecare dintre noi are scris un nume un prenume o adresa și un cod unic. **Numele** fie ca ne place sau nu, suntem obligați sa îl primim de la familie, ei la rândul lor primindu-l fără a avea opțiunea de a-l alege, **prenumele** îl primim de la părinti, din nou fără a avea posibilitatea de a alege. **Adresa** este și ea trecuta pe acest document de hârtie deși multi oameni locuiesc de-a lungul vieții în ale locații.
+Posibil ca aceste date sa fie mai mult sau mai putin interesante dar ele ajung sa fie de cele mai multe ori ca o semn (sau o stampila) pusa pe acea persoana și chiar uneori aceste date sa fie chiar sa marcheze identitatea persoanei. Mai interesanta este **fotografia** care de multe ori poate trezi o amintire sau fi chiar un subiect de vorba sau chiar de glumit (în anumite culturi).
+Rândurile de mai sus nu pregătesc un text satiric sau ceva amuzant, ele defapt descrie un fapt pe care am ajuns sa îl consideram real, ca ceva absolut deși documentul de identitate cu datele din el reprezinta un concept abstract: identificarea corecta, transparenta a unui cetățean sau entitate este un mecanism de încapsulare și asigurare a **Încrederii**. În afara de a dovedi că persoana A este adevărata, ca este cine spune ca este restul informațiilor ca nume, prenume, adresa ar trebui sa fie doar opționale pentru ca nu au însemnătatea care societatea le-a atribuit, ele sunt doar niște date de umplutura. Fie ca ma cheamă ABC sau maine îmi schimb numele în XYZ eu sunt acela și metoda prin care ma identific trebuie sa-mi permită asta._
 
 
 **Cuprins**
@@ -28,6 +32,10 @@ Protocolul Identității Fluide (PIF) este un protocol distribuit, coeziv și un
 
 Introducere Identitate Fluidă
 -----------------------------
+
+Protocolul Identității Fluide (PIF) este un protocol distribuit, coeziv și universal pentru crearea de metode digitale de identitate și totodată un standard de verificare a identității. 
+În cadrul PIF, identitatea este definită ca o structură care pornește de la un obiect numit Rădăcina Identității, de la baza și cu ajutorul căruia vor putea fi create diverse tipuri de identitate granulare ca documente/cărți de identitate, certificate de naștere, identități digitale și alte noi concepte de identitate. 
+
 
 ### Scop
 
